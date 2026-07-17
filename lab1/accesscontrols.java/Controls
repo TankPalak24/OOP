@@ -1,0 +1,26 @@
+class AccessControl{
+    private int a=10;
+    int b=20;
+    protected int c=30;
+    public int d=40;
+    void display()
+    {
+        System.out.println(a);
+        System.out.println(b);
+        System.out.println(c);
+        System.out.println(d);
+
+    }
+}
+public class Controls
+{
+    public static void main(String[] args) {
+        AccessControl a1=new AccessControl();
+        System.out.println("all are printed");
+        a1.display();
+        System.out.println("private can't access bcz class has been changed");
+        System.out.println(a1.b);
+        System.out.println(a1.c);
+        System.out.println(a1.d);
+    }
+}
